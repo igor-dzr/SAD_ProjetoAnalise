@@ -23,8 +23,7 @@ ARQUIVO_CSV = PASTA / "dados" / "datatran2024.csv"
 # ==================================================
 
 st.set_page_config(
-    page_title="SAD PRF | Análise de Acidentes",
-    page_icon="🚘",
+    page_title="SAD PRF | Análise de Acidentes",   
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -144,7 +143,7 @@ except Exception as erro:
 # ==================================================
 
 st.markdown(
-    '<div class="titulo-principal">🚘 Sistema de Apoio à Decisão</div>',
+    '<div class="titulo-principal"> Sistema de Apoio à Decisão</div>',
     unsafe_allow_html=True
 )
 
