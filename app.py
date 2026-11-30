@@ -420,12 +420,9 @@ with aba_desempenho:
 
         st.subheader(nome)
 
-        c1, c2, c3, c4 = st.columns(4)
+        c2, c3, c4 = st.columns(3)
 
-        c1.metric(
-            "Acurácia",
-            f"{resultado['acuracia'] * 100:.2f}%"
-        )
+       
 
         c2.metric(
             "Precisão",
@@ -433,12 +430,12 @@ with aba_desempenho:
         )
 
         c3.metric(
-            "Revocação",
+            "Recall",
             f"{resultado['revocacao'] * 100:.2f}%"
         )
 
         c4.metric(
-            "F1-score",
+            "F-score",
             f"{resultado['f1_score'] * 100:.2f}%"
         )
 
